@@ -1,0 +1,1 @@
+AI adaptation of Start Bootstrap Personal (https://startbootstrap.com/theme/personal). Open index.html locally. Upload contents to GitHub Pages root. No build required. Original template homepage structure adapted; styles and scripts replaced.
